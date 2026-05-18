@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Generated artifacts
+*.pkl
+*.ipynb
+temp_*.png
+shap_*.png
+feature_imp_*.png
+model_comparison.png
+auto_ds.ipynb
+
+# Environment
+.env
+*.log

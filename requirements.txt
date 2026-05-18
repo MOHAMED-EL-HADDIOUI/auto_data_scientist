@@ -1,0 +1,16 @@
+streamlit
+gradio
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+matplotlib
+seaborn
+shap
+openpyxl
+sqlalchemy
+fastapi
+uvicorn
+python-multipart
+pytest
